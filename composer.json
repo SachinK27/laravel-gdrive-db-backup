@@ -1,0 +1,42 @@
+{
+    "name": "reskyu/laravel-gdrive-db-backup",
+    "description": "Automated, zero-dependency MySQL/MariaDB database backups streamed directly to a Google Drive folder with retention cleanup.",
+    "keywords": [
+        "laravel",
+        "laravel-package",
+        "backup",
+        "database-backup",
+        "google-drive",
+        "mysql",
+        "scheduler"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "reskyu"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-pdo": "*",
+        "ext-zlib": "*",
+        "guzzlehttp/guzzle": "^7.5",
+        "illuminate/console": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/database": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/http": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/support": "^10.0|^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Reskyu\\GdriveBackup\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Reskyu\\GdriveBackup\\GdriveBackupServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
